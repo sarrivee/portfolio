@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% assign about = content | strip %}
+{% if about != "" %}
+<section class="home-about">
+  {{ content }}
+</section>
+{% endif %}

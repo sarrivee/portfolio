@@ -48,7 +48,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor/
-  - cv/index.html
-  - _site/cv/index.html
-  - private/cv/index.html
+  #- cv/index.html
+  #- _site/cv/index.html
+  #- private/cv/index.html
 
