@@ -7,12 +7,12 @@
 // ---------------------------------------------------------------------------
 
 // light — the default
-$bg:      #fbfaf9;   // the page itself
+$bg:      #120115;   // the page itself
 $surface: #ffffff;   // anything sitting on top of the page
-$ink:     #1a1a19;   // body text and headings
-$muted:   #6b6963;   // quieter text: dates, tools, captions
-$line:    #e3e0da;   // hairlines, under the header and between projects
-$accent:  #9d1c20;   // the one highlight colour: links, and the page you are on
+$ink:     #ffffff;   // body text and headings
+$muted:   #e4e4e4;   // quieter text: dates, tools, captions
+$line:    #ffffff;   // hairlines, under the header and between projects
+$accent:  #f9d63b;   // the one highlight colour: links, and the page you are on
 
 // The hamburger menu button is drawn as a picture, so its colour has to be
 // written out separately. %23 is how a "#" is written inside a picture address.
