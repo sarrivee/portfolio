@@ -5,8 +5,8 @@ description: ENGRD 2020 Portfolio Project
 technologies:
   - 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/Fractal.png #replace
-imagealt: fractal thing #also replace
+image: /assets/images/Fig_1_6.jpg
+imagealt: truss design
 ---
 
 >This pedestrian bridge design needed to meet a few criteria. It had to support a distributed load of 30kN, must have an appropriate truss design, cross-sectional geometry, and dimensions. It had to meet a FoS of 2, and must minimize weight under these constraints.
