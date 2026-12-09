@@ -39,12 +39,22 @@ imagealt: fractal thing #also replace
 >
 >===================================================================
 >
->The next step was to analyze the internal forces within the truss members. To do this, I needed to construct a general FBD of the whole truss, and then deconstruct the truss by method of joints to determine the internal forces in each member.
+>The next step was to analyze the internal forces within the truss members. To do this, I needed to construct a general FBD of the whole truss, and then deconstruct the truss by method of joints to determine the internal forces in each member. (I changed the diagonal member angle from 60 degrees to 45 degress)
 >
 ![Fig 1.2](/assets/images/Fig_1_2.jpg)
 >
->From there, I determined that the maximum internal force was 30kN. Using a factor of safety of 2.0, the yield stress of aluminium 6061, and the relationship betweed allowable stress and area, I determined that the cross sectional area of the members must be at least 193.5mm^2.
+>From there, I determined that the maximum internal force was 30kN. Using a factor of safety of 2.0, the yield stress of aluminium 6061, and the relationship betweed allowable stress and area, I determined that the cross sectional area of the members must be at least 193.5mm^2. Given a square cross-section, the diameter must be at least 13.91mm. This seems very small.
+>
+>I got my material properties of 6061 aluminium from [AZO Materials](https://www.azom.com/article.aspx?ArticleID=6636).
 >
 >===================================================================
 >
->Then, I needed to determine the amount of deflection.
+>Then, I needed to use the given max amount of deflection to solve for the minimum member width a second way.
+>
+![Fig 1.3](/assets/images/Fig_1_3.jpg)
+>
+>Using this method, I determined that the truss members should be at least 274mm in diameter, which seems more structurally sound than the previously found value of 13.91mm.
+>
+>Now, I had everything I needed to calculate the total mass of the bridge truss.
+>
+![Fig 1.4](/assets/images/Fig_1_4.jpg)
