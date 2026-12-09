@@ -58,3 +58,10 @@ imagealt: fractal thing #also replace
 >Now, I had everything I needed to calculate the total mass of the bridge truss.
 >
 ![Fig 1.4](/assets/images/Fig_1_4.jpg)
+>
+>===================================================================
+>
+>This is a final, more precise drawing of the truss design
+>
+![Fig 1.5](/assets/images/Fig_1_5.jpg)
+>
